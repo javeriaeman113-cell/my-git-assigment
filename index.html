@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WATCH.es - Luxury Watches</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ 
+               <!-- Search Overlay Box -->
+    <!-- Navbar -->
+        <nav class="navbar">
+            <div class="logo">WATCH<span>.es</span></div>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">home</a></li>
+                    <li><a href="#story">story</a></li>
+                    <li><a href="#shop">shop</a></li>
+                    <li><a href="#contact">contact</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <i class="fa-solid fa-magnifying-glass" id="search-icon" title="Search Watch"></i>
+                    <div class="cart" id="cart-trigger" title="View Cart">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <div class="cart-text">
+                            <span id="cart-count">0 items</span>
+                            <small id="cart-total">$0.00</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    
+        <!-- Search Overlay Box (Navbar ke bahar) -->
+    <div class="search-overlay" id="search-overlay">
+        <div class="search-box-container">
+            <h3>SEARCH WATCHES</h3>
+            <div class="search-input-wrap">
+                <input type="text" id="live-search-input" placeholder="Type watch name or brand...">
+                <i class="fa-solid fa-xmark" id="close-search"></i>
+            </div>
+        </div>
+    </div>
+
+        
+<div class="hero-wrapper" id="hero-wrapper">
+        <!-- Navbar (Bilkul pehle jaisa rahega) -->
+        ...
+
+        <!-- Slider Counter (Bilkul pehle jaisa rahega) -->
+        ...
+
+        <!-- Main Hero Content (Sirf Left Text rahega, Right Box Image hata di) -->
+        <section id="home" class="hero">
+            <div class="hero-left">
+                <p class="brand-name" id="brand-name">MICHAEL KORS</p>
+                <h1 class="main-title" id="main-title">BLAKE</h1>
+                <h2 class="sub-title" id="sub-title">BLACK TONE</h2>
+                <div class="gold-line"></div>
+                <p class="description" id="watch-desc">
+                    Introducing the Blake, a sophisticated watch that works for both casual and formal occasions. Stainless steel renders it a lasting timepiece, while the minimalist display is detailed with understated subdials.
+                </p>
+                <button id="add-cart-btn" class="cart-btn">ADD TO CART - $250</button>
+            </div>
+        </section>
+
+        <!-- Bottom Bar (Bilkul pehle jaisa rahega) -->
+        ...
+
+        <!-- Bottom Bar -->
+        <div class="hero-bottom">
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+            <div class="explore">
+                <div class="line"></div>
+                <a href="#story" class="explore-btn">
+                    <span>Explore</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </a>
+                <div class="line"></div>
+            </div>
+        </div>
+    </div>
+<!-- Shop Section (12 Watches - 3 per row) -->
+    <section id="shop" class="shop-section">
+        <div class="section-header">
+            <p class="sub-heading">EXCLUSIVE COLLECTION</p>
+            <h2 class="section-title">OUR LUXURY WATCHES</h2>
+            <div class="gold-divider"></div>
+        </div>
+
+        <div class="shop-grid">
+            <!-- Watch 1 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://i.pinimg.com/736x/87/24/fd/8724fd73ac39e792bba23a6de95709d1.jpg" alt="Blake Black Tone">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">MICHAEL KORS</span>
+                    <h3>BLAKE BLACK TONE</h3>
+                    <p class="price">$250.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Blake Black Tone', 250)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 2 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://i.pinimg.com/1200x/cd/22/f7/cd22f7dfa7cd5ceaf69210db06064085.jpg" alt="Renato Silver">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">EMPORIO ARMANI</span>
+                    <h3>RENATO SILVER CHRONO</h3>
+                    <p class="price">$320.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Renato Silver Chrono', 320)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 3 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://i.pinimg.com/736x/1a/3e/56/1a3e563d6000c7fd040629471b06ec8b.jpg" alt="Grant Leather">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">FOSSIL</span>
+                    <h3>GRANT CLASSIC LEATHER</h3>
+                    <p class="price">$180.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Grant Classic Leather', 180)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 4 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://i.pinimg.com/736x/aa/40/80/aa40808a192f6104e08244408d4f1fea.jpg" alt="Minimalist Steel">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">DANIEL WELLINGTON</span>
+                    <h3>MINIMALIST STEEL</h3>
+                    <p class="price">$210.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Minimalist Steel', 210)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 5 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://i.pinimg.com/736x/68/67/0f/68670fc247e4538693ed2dbede13f1ac.jpg" alt="Executive Gold">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">ROLEX</span>
+                    <h3>EXECUTIVE GOLD EDITION</h3>
+                    <p class="price">$450.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Executive Gold Edition', 450)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 6 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://i.pinimg.com/736x/2f/87/08/2f8708107c46dee8caee123c6b746e6e.jpg" alt="Sport Chronograph">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">TISSOT</span>
+                    <h3>SPORT CHRONOGRAPH</h3>
+                    <p class="price">$290.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Sport Chronograph', 290)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 7 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://i.pinimg.com/736x/7b/2a/8a/7b2a8aaec2f3ed9d200e1815a2d9f8aa.jpg" alt="Vintage Brown">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">CITIZEN</span>
+                    <h3>VINTAGE BROWN LEATHER</h3>
+                    <p class="price">$195.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Vintage Brown Leather', 195)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 8 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://i.pinimg.com/1200x/c1/6c/db/c16cdb688bbe485dff1e84bf2e2b5f54.jpg" alt="Diamond Accent">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">OMEGA</span>
+                    <h3>DIAMOND ACCENT LUXE</h3>
+                    <p class="price">$550.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Diamond Accent Luxe', 550)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 9 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="	https://i.pinimg.com/736x/41/14/af/4114af75a492b6f8456170e8ab158c51.jpg" alt="Modern Mesh">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">SKAGEN</span>
+                    <h3>MODERN MESH BAND</h3>
+                    <p class="price">$230.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Modern Mesh Band', 230)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 10 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://i.pinimg.com/736x/10/e8/40/10e84027f55e852914b38e83ce708929.jpg" alt="Automatic Skeleton">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">SEIKO</span>
+                    <h3>AUTOMATIC SKELETON</h3>
+                    <p class="price">$480.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Automatic Skeleton', 480)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 11 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://i.pinimg.com/1200x/25/7c/8d/257c8de44f5f7acec90383358489a9cd.jpg" alt="Urban Dual Time">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">BULOVA</span>
+                    <h3>URBAN DUAL TIME</h3>
+                    <p class="price">$275.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Urban Dual Time', 275)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 12 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://i.pinimg.com/736x/a6/45/32/a64532f283e6dc0bef4b64449af538ed.jpg" alt="Rose Gold Classic">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">MVMT</span>
+                    <h3>ROSE GOLD CLASSIC</h3>
+                    <p class="price">$340.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Rose Gold Classic', 340)">ADD TO CART</button>
+                </div>
+            </div>
+        
+        <!-- Watch 13 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="	https://i.pinimg.com/736x/89/a8/6e/89a86e3f7105931b74f291922fde10e6.jpg" alt="Chrono Master">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">TAG HEUER</span>
+                    <h3>CHRONO MASTER PRO</h3>
+                    <p class="price">$620.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Chrono Master Pro', 620)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 14 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://i.pinimg.com/736x/2c/6f/6f/2c6f6ff5de564d64a98e7c58b33ae1b8.jpg" alt="Midnight Silver">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">MOVADO</span>
+                    <h3>MIDNIGHT SILVER MUSEUM</h3>
+                    <p class="price">$390.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Midnight Silver Museum', 390)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 15 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="	https://i.pinimg.com/736x/c7/d1/32/c7d132593ed129a2b545de681503ac00.jpg" alt="Royal Blue Dial">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">LONGINES</span>
+                    <h3>ROYAL BLUE HYDRO</h3>
+                    <p class="price">$510.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Royal Blue Hydro', 510)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 16 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=600&q=80" alt="Submariner Black">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">ROLEX</span>
+                    <h3>SUBMARINER STEALTH</h3>
+                    <p class="price">$750.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Submariner Stealth', 750)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 17 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?auto=format&fit=crop&w=600&q=80" alt="Heritage Gold">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">CARTIER</span>
+                    <h3>HERITAGE GOLD TANK</h3>
+                    <p class="price">$680.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Heritage Gold Tank', 680)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 18 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?auto=format&fit=crop&w=600&q=80" alt="Aviator Classic">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">BREITLING</span>
+                    <h3>AVIATOR NAVITIMER</h3>
+                    <p class="price">$590.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Aviator Navitimer', 590)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 19 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?auto=format&fit=crop&w=600&q=80" alt="Carbon Fiber">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">HUBLOT</span>
+                    <h3>CARBON FIBER FUSION</h3>
+                    <p class="price">$820.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Carbon Fiber Fusion', 820)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 20 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://images.unsplash.com/photo-1622434641406-a158123450f9?auto=format&fit=crop&w=600&q=80" alt="Minimal Nordic">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">NORDGREEN</span>
+                    <h3>NORDIC PHILOSOPHER</h3>
+                    <p class="price">$220.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Nordic Philosopher', 220)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 21 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://images.unsplash.com/photo-1594576722512-582bcd46fba3?auto=format&fit=crop&w=600&q=80" alt="Titanium Sport">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">GARMIN</span>
+                    <h3>TITANIUM MARQ LUXE</h3>
+                    <p class="price">$410.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Titanium Marq Luxe', 410)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 22 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://images.unsplash.com/photo-1585123334904-845d60e97b29?auto=format&fit=crop&w=600&q=80" alt="Emerald Dial">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">PATEK PHILIPPE</span>
+                    <h3>EMERALD NAUTILUS</h3>
+                    <p class="price">$950.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Emerald Nautilus', 950)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Watch 23 -->
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://images.unsplash.com/photo-1619134778706-7015533a6150?auto=format&fit=crop&w=600&q=80" alt="Onyx Dress">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">HAMILTON</span>
+                    <h3>ONYX JAZZMASTER</h3>
+                    <p class="price">$370.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Onyx Jazzmaster', 370)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="card-img-box">
+                    <img src="https://images.unsplash.com/photo-1609587312208-cea54be969e7?auto=format&fit=crop&w=600&q=80" alt="Platinum Tourbillon">
+                </div>
+                <div class="card-info">
+                    <span class="card-brand">AUDEMARS PIGUET</span>
+                    <h3>PLATINUM ROYAL OAK</h3>
+                    <p class="price">$890.00</p>
+                    <button class="shop-cart-btn" onclick="addToCartFromShop('Platinum Royal Oak', 890)">ADD TO CART</button>
+                </div>
+            </div>
+</div>
+
+    </section>
+    <section id="story" class="story-section">
+        <div class="story-container">
+            <div class="story-image">
+                <img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=800&q=80" alt="Luxury Watch Craftsmanship">
+            </div>
+            <div class="story-content">
+                <p class="sub-heading">HERITAGE & PRECISION</p>
+                <h2 class="section-title">THE ART OF TIMEKEEPING</h2>
+                <div class="gold-line"></div>
+                <p class="description">
+                    At WATCH.es, every timepiece tells a story of architectural precision and timeless elegance. Curated from the world's finest horological houses, our collection brings together master craftsmanship, sapphire crystal durability, and modern minimalism.
+                </p>
+                <div class="story-stats">
+                    <div class="stat-box">
+                        <h3>24+</h3>
+                        <span>LUXURY BRANDS</span>
+                    </div>
+                    <div class="stat-box">
+                        <h3>100%</h3>
+                        <span>AUTHENTIC</span>
+                    </div>
+                    <div class="stat-box">
+                        <h3>5 YR</h3>
+                        <span>WARRANTY</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-wrapper">
+            
+            <!-- Left Side: Editorial Text & Details -->
+            <div class="contact-left">
+                <p class="contact-tag">LET'S KEEP IN TOUCH</p>
+                <h2 class="contact-heading">Have a timeless <span>inquiry?</span></h2>
+                <p class="contact-desc">
+                    Send a note, inquire about a limited edition timepiece, or let us know which watch you would love to see in our collection.
+                </p>
+
+                <div class="contact-details">
+                    <div class="detail-row">
+                        <i class="fa-regular fa-envelope"></i>
+                        <span>concierge@watch.es</span>
+                    </div>
+                    <div class="detail-row">
+                        <i class="fa-regular fa-heart"></i>
+                        <span>Crafted with collectors in mind</span>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-right">
+                <form class="contact-card" id="contact-form" novalidate>
+                    
+                    <div class="field-box">
+                        <label for="contact-name">Your name</label>
+                        <input type="text" id="contact-name" placeholder="Your full name">
+                        <small class="error-msg" id="name-error"></small>
+                    </div>
+
+                    <div class="field-box">
+                        <label for="contact-phone">Phone number</label>
+                        <input type="tel" id="contact-phone" placeholder="03001234567">
+                        <small class="error-msg" id="phone-error"></small>
+                    </div>
+
+                    <div class="field-box">
+                        <label for="contact-address">Your address</label>
+                        <input type="text" id="contact-address" placeholder="Street, City, Country">
+                        <small class="error-msg" id="address-error"></small>
+                    </div>
+
+                    <div class="field-box">
+                        <label for="contact-comment">Your comment</label>
+                        <textarea id="contact-comment" rows="3" placeholder="Write your comment or watch inquiry..."></textarea>
+                        <small class="error-msg" id="comment-error"></small>
+                    </div>
+
+                    <button type="submit" class="submit-pill-btn">
+                        Send message <i class="fa-solid fa-arrow-up-right"></i>
+                    </button>
+
+                    <p class="success-msg" id="form-success"></p>
+                </form>
+            </div>
+
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
